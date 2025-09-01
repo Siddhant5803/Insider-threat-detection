@@ -14,7 +14,7 @@ The system leverages **multi-source CERT logs** (logon, device, email, file) to 
 ## 🚀 Features
 -  **Multi-source log analysis** — integrates logon, device, email, and file access logs  
 -  **Feature engineering** — temporal patterns, email indicators, network centrality metrics  
--  **Anomaly detection with Random Forest & Isolation Forest** — detects deviations from normal user behavior  
+-  **Anomaly detection with Isolation Forest** — detects deviations from normal user behavior  
 -  **Unsupervised ML** — anomaly scoring & ranking without labeled data  
 -  **Interactive Streamlit dashboard** — visualize high-risk users, trends, and raw logs
 
@@ -51,7 +51,7 @@ The system leverages **multi-source CERT logs** (logon, device, email, file) to 
 ## 🛠️ Tech Stack
 - **Python 3.x**  
 - **Pandas, NumPy, Scikit-learn**  
-- **Random Forest & Isolation Forest models**  
+- **Isolation Forest model**  
 - **NetworkX** (for network centrality features)  
 - **Streamlit** (interactive dashboard & visualization)  
 
